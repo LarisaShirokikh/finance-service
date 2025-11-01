@@ -1,0 +1,26 @@
+.
+├── .pre-commit-config.yaml
+├── Dockerfile
+├── Makefile
+├── README.md
+├── app
+│   ├── api
+│   │   ├── api.py
+│   │   └── routers
+│   │       ├── auth.py
+│   │       └── wallets.py
+│   ├── core
+│   │   └── config.py
+│   ├── main.py
+│   ├── models
+│   ├── repositories
+│   ├── schemas
+│   ├── scripts
+│   ├── services
+│   ├── shared
+│   └── tasks
+├── poetry.lock
+├── pyproject.toml
+└── structure.txt
+
+12 directories, 12 files

@@ -1,0 +1,115 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# === Virtual Environments ===
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# === Poetry ===
+poetry.lock
+.venv/
+
+# === IDEs ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# === Operating Systems ===
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# === Logs ===
+*.log
+logs/
+log/
+
+# === Database ===
+*.db
+*.sqlite
+*.sqlite3
+db.sqlite3
+database.db
+
+# === Environment Variables & Secrets ===
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+secrets/
+*.pem
+*.key
+*.crt
+
+# === Testing ===
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# === Cache ===
+.cache/
+.mypy_cache/
+.ruff_cache/
+.black_cache/
+
+# === Docker ===
+.dockerignore
+
+# === Project Specific ===
+uploads/
+reports/
+temp/
+tmp/
+
+# === Jupyter Notebooks ===
+.ipynb_checkpoints
+
+# === Documentation ===
+docs/_build/
+
+# === Backup files ===
+*.bak
+*.backup
+*.old
